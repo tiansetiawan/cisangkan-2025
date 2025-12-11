@@ -1,0 +1,85 @@
+.sliderContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.bannerImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.locationOverlay {
+  position: absolute;
+  bottom: 2.5rem;
+  right: 2.5rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.25rem;
+  z-index: 10;
+}
+
+.locationText {
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Mobile Styles */
+@media (max-width: 640px) {
+ .imageContainer {
+    height: 400px;
+  }
+  
+  .bannerImage {
+    object-fit: cover;
+  }
+  
+  .locationOverlay {
+    bottom: 1.5rem;
+    right: 1.5rem;
+    padding: 0.2rem 0.4rem;
+  }
+  
+  .locationText {
+    font-size: 0.7rem;
+  }
+}
+
+/* Specific mobile breakpoint */
+@media (max-width: 430px) {
+  .imageContainer {
+    height: 582px;
+  }
+  
+  .bannerImage {
+    height: 582px;
+    object-position: center;
+  }
+  
+  .locationOverlay {
+    bottom: 1rem;
+    right: 1rem;
+    padding: 0.1rem 0.3rem;
+  }
+  
+  .locationText {
+    font-size: 0.6rem;
+  }
+}
+
+/* Remove unused styles */
